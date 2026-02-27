@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Aipulsedevice" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- 设置默认背景色，避免白屏 -->
+        <item name="android:windowBackground">@color/splash_background</item>
+    </style>
+    
+    <!-- 启动页主题 - 必须继承 AppCompat 主题，因为 SplashActivity 使用 AppCompatActivity -->
+    <style name="Theme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_0_1</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

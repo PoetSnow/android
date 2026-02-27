@@ -1,0 +1,434 @@
+
+.order-list-container[data-v-456ecf67] {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+.order-list-container *[data-v-456ecf67] {
+    box-sizing: border-box;
+}
+
+  /* Tab切换样式 */
+.tab-section[data-v-456ecf67] {
+    background-color: #fff;
+    padding: 0 0.625rem;
+    margin: 0.625rem 0.625rem 0 0.625rem;
+    border-radius: 0.375rem 0.375rem 0 0;
+}
+.tab-container[data-v-456ecf67] {
+    display: flex;
+    border-bottom: 0.03125rem solid #eee;
+}
+.tab-item[data-v-456ecf67] {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9375rem 0.625rem;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.tab-item.active[data-v-456ecf67] {
+    color: #007aff;
+}
+.tab-item.active[data-v-456ecf67]::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1.875rem;
+    height: 0.125rem;
+    background-color: #007aff;
+    border-radius: 0.0625rem;
+}
+.tab-text[data-v-456ecf67] {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: inherit;
+}
+.tab-content[data-v-456ecf67] {
+    flex: 1;
+}
+
+  /* 中药处方占位样式 */
+.chinese-medicine-placeholder[data-v-456ecf67] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3.125rem 0.625rem;
+    background-color: #fff;
+    margin: 0 0.625rem 0.625rem 0.625rem;
+    border-radius: 0 0 0.375rem 0.375rem;
+    min-height: 12.5rem;
+}
+.placeholder-text[data-v-456ecf67] {
+    font-size: 1rem;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 0.625rem;
+}
+.placeholder-desc[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #999;
+}
+
+  /* 搜索区域样式 */
+.search-section[data-v-456ecf67] {
+    background-color: #fff;
+    padding: 0.9375rem 0.625rem;
+    margin: 0 0.625rem 0.625rem 0.625rem;
+    border-radius: 0 0 0.375rem 0.375rem;
+}
+.search-form[data-v-456ecf67] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.78125rem;
+}
+.form-item[data-v-456ecf67] {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.date-range[data-v-456ecf67] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+.date-range uni-picker[data-v-456ecf67] {
+    flex: 1;
+    width: 100%;
+}
+.date-picker[data-v-456ecf67] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5625rem 0.46875rem;
+    background-color: #f8f8f8;
+    border-radius: 0.25rem;
+    flex: 1;
+    font-size: 0.875rem;
+    color: #666;
+    text-align: center;
+    min-height: 1.875rem;
+    box-sizing: border-box;
+}
+.separator[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #999;
+    padding: 0 0.3125rem;
+    flex-shrink: 0;
+}
+.input[data-v-456ecf67] {
+    flex: 1;
+    padding: 0.5625rem 0.46875rem;
+    background-color: #f8f8f8;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    width: 100%;
+    min-height: 1.875rem;
+    box-sizing: border-box;
+}
+.search-buttons[data-v-456ecf67] {
+    display: flex;
+    gap: 0.625rem;
+    margin-top: 0.46875rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+.search-btn[data-v-456ecf67],
+  .reset-btn[data-v-456ecf67] {
+    flex: 1;
+    padding: 0.375rem;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    border: none;
+    height: 1.875rem;
+    line-height: 1.125rem;
+}
+.search-btn[data-v-456ecf67] {
+    background-color: #007aff;
+    color: #fff;
+}
+.reset-btn[data-v-456ecf67] {
+    background-color: #f0f0f0;
+    color: #666;
+}
+
+  /* 列表区域样式 */
+.list-section[data-v-456ecf67] {
+    margin: 0.625rem;
+}
+
+  /* 订单列表样式 */
+.order-list[data-v-456ecf67] {
+    background-color: #fff;
+    border-radius: 0.375rem;
+}
+.order-item[data-v-456ecf67] {
+    padding: 0.9375rem;
+    border-bottom: 0.0625rem solid #eee;
+    cursor: pointer;
+}
+.order-item[data-v-456ecf67]:last-child {
+    border-bottom: none;
+}
+.order-item[data-v-456ecf67]:active {
+    background-color: #f8f8f8;
+}
+.order-header[data-v-456ecf67] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.625rem;
+}
+.order-id[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: bold;
+}
+.order-status[data-v-456ecf67] {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+}
+.status-pending[data-v-456ecf67] {
+    background-color: #fff3cd;
+    color: #856404;
+}
+.status-paid[data-v-456ecf67] {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+.status-completed[data-v-456ecf67] {
+    background-color: #d4edda;
+    color: #155724;
+}
+.status-cancelled[data-v-456ecf67] {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+.status-refunded[data-v-456ecf67] {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+.status-unknown[data-v-456ecf67] {
+    background-color: #f8f9fa;
+    color: #6c757d;
+}
+.order-content[data-v-456ecf67] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.625rem;
+}
+.checkbox-wrapper[data-v-456ecf67] {
+    flex-shrink: 0;
+}
+.checkbox[data-v-456ecf67] {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 0.0625rem solid #ddd;
+    border-radius: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    transition: all 0.2s ease;
+}
+.checkbox.checked[data-v-456ecf67] {
+    background-color: #007aff;
+    border-color: #007aff;
+}
+.checkbox.disabled[data-v-456ecf67] {
+    background-color: #f5f5f5;
+    border-color: #ddd;
+    opacity: 0.5;
+}
+.checkbox-icon[data-v-456ecf67] {
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.order-main-content[data-v-456ecf67] {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.46875rem;
+}
+.user-info[data-v-456ecf67] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.9375rem;
+}
+.username[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: bold;
+}
+.phone[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #666;
+}
+.order-details[data-v-456ecf67] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.46875rem;
+}
+.product-list[data-v-456ecf67] {
+    flex: 1;
+}
+.product-item[data-v-456ecf67] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.3125rem;
+}
+.product-item[data-v-456ecf67]:last-child {
+    margin-bottom: 0;
+}
+.product-name[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #333;
+    flex: 1;
+}
+.product-price[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #666;
+    flex-shrink: 0;
+}
+.total-section[data-v-456ecf67] {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 0.3125rem;
+    border-top: 0.03125rem solid #eee;
+}
+.total-label[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #666;
+    margin-right: 0.3125rem;
+}
+.amount[data-v-456ecf67] {
+    font-size: 1rem;
+    color: #ff6b35;
+    font-weight: bold;
+}
+.order-time[data-v-456ecf67] {
+    font-size: 0.75rem;
+    color: #999;
+}
+
+  /* 空状态和加载状态 */
+.empty-state[data-v-456ecf67],
+  .loading-state[data-v-456ecf67] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.125rem 0.625rem;
+    background-color: #fff;
+    border-radius: 0.375rem;
+}
+.empty-text[data-v-456ecf67],
+  .loading-text[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #999;
+}
+
+  /* 加载更多样式 */
+.load-more-section[data-v-456ecf67] {
+    padding: 0.9375rem 0.625rem;
+    text-align: center;
+}
+.loading-more[data-v-456ecf67],
+  .load-more-tip[data-v-456ecf67] {
+    padding: 0.625rem;
+    background-color: #fff;
+    border-radius: 0.375rem;
+    margin: 0 0.625rem;
+}
+.loading-text[data-v-456ecf67],
+  .tip-text[data-v-456ecf67],
+  .no-more-text[data-v-456ecf67] {
+    font-size: 0.875rem;
+    color: #999;
+}
+.loading-text[data-v-456ecf67] {
+    color: #007aff;
+}
+.no-more-text[data-v-456ecf67] {
+    color: #ccc;
+    display: block;
+    text-align: center;
+    padding: 0.625rem 0;
+}
+
+  /* 悬浮申请开票按钮样式 */
+.floating-invoice-btn[data-v-456ecf67] {
+    position: fixed;
+    bottom: 3.125rem;
+    right: 0.9375rem;
+    width: 4.375rem;
+    height: 4.375rem;
+    background: linear-gradient(135deg, #007aff, #0056cc);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 122, 255, 0.3);
+    z-index: 999;
+    transition: all 0.3s ease;
+}
+.floating-invoice-btn[data-v-456ecf67]:active:not(.disabled) {
+    transform: scale(0.95);
+    box-shadow: 0 0.125rem 0.375rem rgba(0, 122, 255, 0.4);
+}
+.floating-invoice-btn.disabled[data-v-456ecf67] {
+    background: linear-gradient(135deg, #cccccc, #999999);
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+.invoice-btn-text[data-v-456ecf67] {
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.2;
+    padding: 0 0.3125rem;
+}
+
+  /* 选择状态样式 */
+.order-item.selected[data-v-456ecf67] {
+    background-color: #e3f2fd;
+    border-left: 0.1875rem solid #007aff;
+}
+.order-item.selected .order-content[data-v-456ecf67] {
+    position: relative;
+}
+
+
+  /* 开票状态标签样式 */
+.invoice-status-badge[data-v-456ecf67] {
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.375rem;
+    font-size: 0.625rem;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+.invoice-status-badge.status-processing[data-v-456ecf67] {
+    background-color: #ffc107;
+    color: #fff;
+}
+.invoice-status-badge.status-invoiced[data-v-456ecf67] {
+    background-color: #28a745;
+    color: #fff;
+}
+.invoice-status-badge.status-failed[data-v-456ecf67] {
+    background-color: #dc3545;
+    color: #fff;
+}

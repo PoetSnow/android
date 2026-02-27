@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB 设备过滤器：VID 0x0483, PID 0x5740 -->
+    <usb-device
+        vendor-id="1155"
+        product-id="22336" />
+</resources>

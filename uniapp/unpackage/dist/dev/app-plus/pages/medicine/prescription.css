@@ -1,0 +1,1119 @@
+
+.container[data-v-eda4004e] {
+    background: #fff;
+    min-height: 100vh;
+    padding-bottom: 4.375rem;
+
+    padding-left: 0.125rem;
+    padding-right: 0.125rem;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+  /* 自定义导航栏样式 */
+.custom-navbar[data-v-eda4004e] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2.75rem;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.1);
+    padding-top: var(--status-bar-height, 1.375rem);
+}
+.navbar-title[data-v-eda4004e] {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+  /* 临床诊断区样式 */
+.clinical-diagnosis-section[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 0.5rem 0.25rem;
+    border: 0.03125rem solid #e9ecef;
+    box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+.clinical-diagnosis-section[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0.125rem;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.clinical-diagnosis-section .section-header[data-v-eda4004e] {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+}
+.clinical-diagnosis-section .section-title[data-v-eda4004e] {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    display: block;
+}
+.clinical-diagnosis-section .section-subtitle[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #6c757d;
+    margin-top: 0.25rem;
+    display: block;
+}
+.clinical-diagnosis-section .diagnosis-content[data-v-eda4004e] {
+    margin-top: 0.625rem;
+}
+.clinical-diagnosis-section .diagnosis-row[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    margin-bottom: 0.625rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.03125rem solid #f8f9fa;
+}
+.clinical-diagnosis-section .diagnosis-row[data-v-eda4004e]:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.clinical-diagnosis-section .diagnosis-label[data-v-eda4004e] {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #495057;
+    min-width: 2.5rem;
+    text-align: left;
+    padding-top: 0.25rem;
+    flex-shrink: 0;
+}
+.clinical-diagnosis-section .diagnosis-input-area[data-v-eda4004e] {
+    flex: 1;
+    position: relative;
+}
+
+  /* 诊断输入容器样式 */
+.diagnosis-input-container[data-v-eda4004e] {
+    width: 100%;
+}
+.add-diagnosis-btn[data-v-eda4004e] {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: #fff;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0 0.75rem;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+    justify-content: center;
+    box-shadow: 0 0.125rem 0.375rem rgba(40, 167, 69, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+.add-diagnosis-btn[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+.add-diagnosis-btn[data-v-eda4004e]:hover::before {
+    left: 100%;
+}
+.add-diagnosis-btn[data-v-eda4004e]:active {
+    background: linear-gradient(135deg, #218838 0%, #1ea085 100%);
+    transform: translateY(0.0625rem) scale(0.98);
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.4);
+}
+.add-icon[data-v-eda4004e] {
+    font-size: 1rem;
+    font-weight: bold;
+}
+.add-text[data-v-eda4004e] {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+  /* 辨证输入框样式 */
+.syndrome-input[data-v-eda4004e] {
+    width: 100%;
+    height: 2.25rem;
+    padding: 0 0.625rem;
+    border: 0.0625rem solid #e9ecef;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    background: #fff;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+.syndrome-input[data-v-eda4004e]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.09375rem rgba(0, 123, 255, 0.1);
+    outline: none;
+}
+
+  /* 搜索结果样式 */
+.search-results[data-v-eda4004e] {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 0.03125rem solid #e9ecef;
+    border-radius: 0.375rem;
+    box-shadow: 0 0.125rem 0.375rem rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    max-height: 12.5rem;
+    overflow-y: auto;
+    margin-top: 0.125rem;
+}
+.search-loading[data-v-eda4004e],
+  .search-no-results[data-v-eda4004e] {
+    padding: 0.75rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.8125rem;
+}
+.search-result-list[data-v-eda4004e] {
+    width: 100%;
+}
+.search-result-item[data-v-eda4004e] {
+    padding: 0.625rem 0.75rem;
+    border-bottom: 0.03125rem solid #f8f9fa;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 2.5rem;
+}
+.search-result-item[data-v-eda4004e]:last-child {
+    border-bottom: none;
+}
+.search-result-item[data-v-eda4004e]:hover {
+    background-color: #f8f9fa;
+}
+.search-result-item[data-v-eda4004e]:active {
+    background-color: #e9ecef;
+}
+.result-content[data-v-eda4004e] {
+    flex: 1;
+}
+.result-name[data-v-eda4004e] {
+    display: block;
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+.result-code[data-v-eda4004e] {
+    display: block;
+    font-size: 0.75rem;
+    color: #6c757d;
+}
+.selection-indicator[data-v-eda4004e] {
+    margin-left: 0.5rem;
+    flex-shrink: 0;
+}
+.unselected-icon[data-v-eda4004e] {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+  /* 诊断显示样式 */
+.diagnosis-display[data-v-eda4004e] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+.diagnosis-list[data-v-eda4004e] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+    width: 100%;
+}
+.diagnosis-item[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 0.5rem 0.625rem;
+    border-radius: 0.5rem;
+    border: 0.0625rem solid #e9ecef;
+    box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+.diagnosis-item[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.1875rem;
+    height: 100%;
+    background: linear-gradient(180deg, #66ea78 0%, #4ba268 100%);
+    border-radius: 0 0.09375rem 0.09375rem 0;
+}
+.diagnosis-item[data-v-eda4004e]:hover {
+    transform: translateY(-0.0625rem);
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+    border-color: #66ea71;
+}
+.diagnosis-text[data-v-eda4004e] {
+    flex: 1;
+    font-size: 0.875rem;
+    color: #2c3e50;
+    word-break: break-all;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-left: 0.25rem;
+    padding-right: 0.375rem;
+}
+.remove-diagnosis-btn[data-v-eda4004e] {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 1.125rem;
+    height: 1.125rem;
+    font-size: 0.6875rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 0.375rem;
+    flex-shrink: 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0.0625rem 0.25rem rgba(255, 107, 107, 0.3);
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+}
+.remove-diagnosis-btn[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+.remove-diagnosis-btn[data-v-eda4004e]:hover::before {
+    left: 100%;
+}
+.remove-diagnosis-btn[data-v-eda4004e]:active {
+    background: linear-gradient(135deg, #e5554a 0%, #d44a42 100%);
+    transform: translateY(0.03125rem) scale(0.95);
+    box-shadow: 0 0.03125rem 0.125rem rgba(255, 107, 107, 0.4);
+}
+.edit-diagnosis-container[data-v-eda4004e] {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+.edit-diagnosis-btn[data-v-eda4004e] {
+    background: #fff;
+    color: #28a745;
+    border: 0.0625rem solid #28a745;
+    border-radius: 0.625rem;
+    padding: 0.15625rem 1.5625rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.1);
+    position: relative;
+    overflow: hidden;
+    align-self: flex-start;
+    margin-left: 0;
+    margin-right: auto;
+}
+.edit-diagnosis-btn[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(40, 167, 69, 0.1), transparent);
+    transition: left 0.5s;
+}
+.edit-diagnosis-btn[data-v-eda4004e]:hover::before {
+    left: 100%;
+}
+.edit-diagnosis-btn[data-v-eda4004e]:active {
+    background: #f0f8f0;
+    color: #218838;
+    border-color: #218838;
+    transform: translateY(0.0625rem) scale(0.98);
+    box-shadow: 0 0.03125rem 0.125rem rgba(40, 167, 69, 0.2);
+}
+
+  /* 中药选择区样式 */
+.medicine-selection-section[data-v-eda4004e] {
+    background: #f0f8f0;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin: 0.5rem 0.25rem;
+    border: 0.0625rem solid #d4edda;
+    position: relative;
+}
+.medicine-selection-section[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0.1875rem;
+    background: linear-gradient(90deg, #28a745, #5cb85c);
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.section-header[data-v-eda4004e] {
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.375rem;
+    border-bottom: 0.0625rem solid #d4edda;
+}
+.section-title[data-v-eda4004e] {
+    font-size: 0.9375rem;
+    font-weight: bold;
+    color: #28a745;
+    display: block;
+}
+.medicine-btn[data-v-eda4004e] {
+    background: #28a745 !important;
+    color: #fff !important;
+    border: 0.0625rem solid #28a745 !important;
+    transition: all 0.3s ease;
+    width: 100%;
+    height: 2.5rem;
+    line-height: 2.5rem;
+    font-size: 0.875rem;
+    border-radius: 0.25rem;
+}
+.medicine-btn[data-v-eda4004e]:active {
+    background: #218838 !important;
+    transform: scale(0.98);
+}
+
+  /* 已选中药列表样式 */
+.selected-medicines-list[data-v-eda4004e] {
+    width: 100%;
+    margin-top: 0.375rem;
+    margin-bottom: 0.375rem;
+}
+.selected-medicine-item[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+    margin-bottom: 0.375rem;
+    border: 0.03125rem solid #d4edda;
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.1);
+}
+.medicine-info-group[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+.medicine-info[data-v-eda4004e] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.medicine-title[data-v-eda4004e] {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+.medicine-meta[data-v-eda4004e] {
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+    color: #666;
+}
+.medicine-quantity[data-v-eda4004e] {
+    color: #28a745;
+    font-weight: bold;
+}
+.medicine-method[data-v-eda4004e] {
+    color: #28a745;
+    font-weight: bold;
+}
+.remove-medicine-btn[data-v-eda4004e] {
+    background: #dc3545;
+    color: #fff;
+    border-radius: 0.1875rem;
+    padding: 0.15625rem 0.3125rem;
+    font-size: 0.75rem;
+    border: none;
+    white-space: nowrap;
+    margin-left: 0.5rem;
+}
+
+  /* 药量计算器样式 */
+.dosage-calculator[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+    margin-top: 0.375rem;
+    border: 0.0625rem solid #28a745;
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.15);
+}
+.calculator-header[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.375rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+}
+.calculator-icon[data-v-eda4004e] {
+    font-size: 0.75rem;
+    margin-right: 0.25rem;
+}
+.calculator-title[data-v-eda4004e] {
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: #28a745;
+}
+.calculator-content[data-v-eda4004e] {
+    display: flex;
+    justify-content: center;
+}
+.dosage-info[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.dosage-text[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #28a745;
+    font-weight: bold;
+    background: #f0f8f0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #d4edda;
+}
+.dosage-label[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #666;
+}
+.quantity-selector[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    border: 0.0625rem solid #28a745;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background: #fff;
+}
+.quantity-btn[data-v-eda4004e] {
+    width: 1.875rem;
+    height: 1.875rem;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    font-size: 0.875rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.quantity-btn[data-v-eda4004e]:active {
+    background: #218838;
+    transform: scale(0.95);
+}
+.quantity-btn[data-v-eda4004e]:disabled {
+    background: #ccc;
+    color: #999;
+    cursor: not-allowed;
+}
+.quantity-btn.minus[data-v-eda4004e] {
+    border-radius: 0.75rem 0 0 0.75rem;
+}
+.quantity-btn.plus[data-v-eda4004e] {
+    border-radius: 0 0.75rem 0.75rem 0;
+}
+.quantity-input[data-v-eda4004e] {
+    width: 2.5rem;
+    height: 1.875rem;
+    border: none;
+    text-align: center;
+    font-size: 0.8125rem;
+    font-weight: bold;
+    color: #28a745;
+    background: #fff;
+    outline: none;
+}
+.total-dosage[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #28a745;
+    font-weight: bold;
+    background: #fff;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #28a745;
+}
+
+  /* 用法用量样式 */
+.usage-dosage-section[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+    margin-top: 0.375rem;
+    border: 0.0625rem solid #28a745;
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.15);
+}
+.usage-content[data-v-eda4004e] {
+    margin-top: 0.5rem;
+}
+.usage-row[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    gap: 0.1875rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.required-mark[data-v-eda4004e] {
+    color: #e74c3c;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.usage-input[data-v-eda4004e] {
+    width: 1.875rem;
+    height: 1.5625rem;
+    border: 0.0625rem solid #28a745;
+    border-radius: 0.25rem;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #28a745;
+    background: #fff;
+    outline: none;
+}
+.usage-input.amount-input[data-v-eda4004e] {
+    width: 2.5rem;
+}
+.usage-unit[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #333;
+    font-weight: 500;
+}
+.usage-text[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+  /* 备注信息样式 */
+.remarks-content[data-v-eda4004e] {
+    margin-top: 0.75rem;
+    padding-top: 0.625rem;
+    border-top: 0.03125rem solid #d4edda;
+}
+.remarks-header[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.375rem;
+    border-bottom: 0.03125rem solid #d4edda;
+}
+.remarks-icon[data-v-eda4004e] {
+    font-size: 0.75rem;
+    margin-right: 0.25rem;
+}
+.remarks-title[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    font-weight: bold;
+    color: #28a745;
+}
+.remarks-input-area[data-v-eda4004e] {
+    text-align: center;
+}
+.remarks-placeholder[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #28a745;
+    cursor: pointer;
+    padding: 0.375rem 0.75rem;
+    background: #f0f8f0;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #d4edda;
+    transition: all 0.3s ease;
+}
+.remarks-placeholder[data-v-eda4004e]:active {
+    background: #d4edda;
+    transform: scale(0.98);
+}
+.remarks-display[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.remarks-text[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #333;
+    background: #f0f8f0;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #d4edda;
+    max-width: 12.5rem;
+    word-break: break-all;
+}
+.edit-remarks-btn[data-v-eda4004e] {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 0.625rem;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.6875rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.edit-remarks-btn[data-v-eda4004e]:active {
+    background: #218838;
+    transform: scale(0.98);
+}
+
+  /* 用药医嘱样式 */
+.medication-instructions-section[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.375rem;
+    padding: 0.5rem;
+    margin-top: 0.375rem;
+    border: 0.0625rem solid #28a745;
+    box-shadow: 0 0.0625rem 0.25rem rgba(40, 167, 69, 0.15);
+}
+.medication-content[data-v-eda4004e] {
+    margin-top: 0.5rem;
+}
+.medication-row[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 0.03125rem solid #f0f0f0;
+    position: relative;
+}
+.medication-row[data-v-eda4004e]:last-child {
+    border-bottom: none;
+}
+.medication-label[data-v-eda4004e] {
+    margin-right: 0.25rem;
+}
+.medication-text[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #333;
+    font-weight: 500;
+    min-width: 3.125rem;
+}
+.medication-input-area[data-v-eda4004e] {
+    flex: 1;
+    margin: 0 0.375rem;
+    cursor: pointer;
+}
+.medication-placeholder[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #28a745;
+    padding: 0.375rem 0.5rem;
+    background: #f0f8f0;
+    border-radius: 0.25rem;
+    border: 0.03125rem solid #d4edda;
+    display: block;
+    text-align: center;
+}
+.medication-display[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.medication-value[data-v-eda4004e] {
+    font-size: 0.8125rem;
+    color: #333;
+    background: #f0f8f0;
+    padding: 0.375rem 0.5rem;
+    border-radius: 0.25rem;
+    border: 0.03125rem solid #d4edda;
+    flex: 1;
+    word-break: break-all;
+}
+.edit-medication-btn[data-v-eda4004e] {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 0.625rem;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.6875rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+.edit-medication-btn[data-v-eda4004e]:active {
+    background: #218838;
+    transform: scale(0.98);
+}
+.medication-arrow[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #999;
+    margin-left: 0.25rem;
+}
+.fixed-bottom-btn[data-v-eda4004e] {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    padding: 0.5rem 0.75rem 1rem 0.75rem;
+    z-index: 100;
+    box-shadow: 0 -0.0625rem 0.25rem #eee;
+}
+.fill-btn[data-v-eda4004e] {
+    width: 100%;
+    background: #1976d2;
+    color: #fff;
+    border-radius: 0.25rem;
+    font-size: 0.9375rem;
+    height: 2.5rem;
+    line-height: 2.5rem;
+    display: block;
+}
+
+  /* 诊断弹窗样式 */
+.diagnosis-modal-overlay[data-v-eda4004e] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+}
+.diagnosis-modal[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.5rem;
+    width: 100%;
+    max-width: 21.25rem;
+    height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 -0.25rem 1rem rgba(0, 0, 0, 0.3);
+    animation: slideUp-eda4004e 0.3s ease-out;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.625rem;
+}
+.modal-header[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.375rem 0.625rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+    background: #f8f9fa;
+    flex-shrink: 0;
+}
+.modal-title[data-v-eda4004e] {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+.close-btn[data-v-eda4004e] {
+    background: none;
+    border: none;
+    font-size: 1.25rem;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    margin: 0;
+}
+.close-btn[data-v-eda4004e]::after {
+    border: none;
+}
+.close-btn[data-v-eda4004e]:active {
+    background: #e9ecef;
+    color: #333;
+}
+.modal-search[data-v-eda4004e] {
+    position: relative;
+    padding: 0.375rem 0.625rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+    flex-shrink: 0;
+}
+.modal-search-input[data-v-eda4004e] {
+    width: 100%;
+    height: 2.25rem;
+    padding: 0 0.625rem;
+    border: 0.0625rem solid #e9ecef;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    background: #fff;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+.modal-search-input[data-v-eda4004e]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.09375rem rgba(0, 123, 255, 0.1);
+    outline: none;
+}
+.clear-search-btn[data-v-eda4004e] {
+    position: absolute;
+    right: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #6c757d;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.clear-search-btn[data-v-eda4004e]:active {
+    background: #495057;
+}
+.modal-results[data-v-eda4004e] {
+    flex: 1;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    min-height: 0;
+    padding: 0.25rem 0;
+    height: calc(80vh - 6.25rem);
+}
+
+  /* 下拉翻页指示器样式 */
+.pull-to-refresh[data-v-eda4004e] {
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.75rem;
+    background: #f8f9fa;
+    border-top: 0.03125rem solid #e9ecef;
+}
+
+  /* 弹窗动画 */
+@keyframes slideUp-eda4004e {
+from {
+      transform: translateY(100%);
+}
+to {
+      transform: translateY(0);
+}
+}
+@keyframes slideDown-eda4004e {
+from {
+      transform: translateY(0);
+}
+to {
+      transform: translateY(100%);
+}
+}
+.diagnosis-modal.closing[data-v-eda4004e] {
+    animation: slideDown-eda4004e 0.3s ease-in;
+}
+.search-placeholder[data-v-eda4004e] {
+    padding: 1.5rem 0.75rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.8125rem;
+}
+.search-results-count[data-v-eda4004e] {
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    color: #28a745;
+    font-size: 0.75rem;
+    background: #f0f8f0;
+    border-bottom: 0.03125rem solid #d4edda;
+    font-weight: 500;
+}
+
+  /* 加载中提示样式 */
+.loading-more[data-v-eda4004e] {
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.75rem;
+    background: #f8f9fa;
+    border-top: 0.03125rem solid #e9ecef;
+}
+
+  /* 没有更多数据提示样式 */
+.no-more-data[data-v-eda4004e] {
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    color: #6c757d;
+    font-size: 0.75rem;
+    background: #f8f9fa;
+    border-top: 0.03125rem solid #e9ecef;
+}
+
+  /* 理疗师信息样式 */
+.therapist-info-section[data-v-eda4004e] {
+    background: #fff;
+    border-radius: 0.5rem;
+    padding: 0.625rem;
+    margin: 0.5rem 0.25rem;
+    border: 0.03125rem solid #e9ecef;
+    box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+.therapist-info-section[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0.125rem;
+    background: linear-gradient(90deg, #6f42c1, #5a32a3);
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.therapist-info-section .section-header[data-v-eda4004e] {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+.therapist-info-section .section-icon[data-v-eda4004e] {
+    font-size: 1rem;
+}
+.therapist-info-section .section-title[data-v-eda4004e] {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #6f42c1;
+}
+.therapist-content[data-v-eda4004e] {
+    margin-top: 0.625rem;
+}
+.therapist-row[data-v-eda4004e] {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.625rem;
+    padding: 0.5rem 0;
+    border-bottom: 0.03125rem solid #f8f9fa;
+    transition: all 0.3s ease;
+}
+.therapist-row[data-v-eda4004e]:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+.therapist-row[data-v-eda4004e]:hover {
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+    padding: 0.5rem 0.375rem;
+    margin: 0 -0.375rem 0.625rem -0.375rem;
+}
+.therapist-label[data-v-eda4004e] {
+    font-size: 0.875rem;
+    color: #495057;
+    font-weight: 600;
+    min-width: 5rem;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+.therapist-value[data-v-eda4004e] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 500;
+    flex: 1;
+}
+.therapist-signature-display[data-v-eda4004e] {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.therapist-signature-image[data-v-eda4004e] {
+    width: 3.75rem;
+    height: 1.875rem;
+    border: 0.0625rem solid #e9ecef;
+    border-radius: 0.25rem;
+    background: #fff;
+    box-shadow: 0 0.0625rem 0.125rem rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.therapist-signature-image[data-v-eda4004e]:hover {
+    border-color: #6f42c1;
+    box-shadow: 0 0.125rem 0.25rem rgba(111, 66, 193, 0.2);
+}
+.no-signature[data-v-eda4004e] {
+    font-size: 0.75rem;
+    color: #6c757d;
+    font-style: italic;
+    padding: 0.25rem 0.375rem;
+    background: #f8f9fa;
+    border-radius: 0.1875rem;
+    border: 0.03125rem dashed #dee2e6;
+}
+.therapist-sign-btn[data-v-eda4004e] {
+    background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    margin-left: 0.5rem;
+    height: 1.5rem;
+    line-height: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0.0625rem 0.25rem rgba(111, 66, 193, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+.therapist-sign-btn[data-v-eda4004e]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+.therapist-sign-btn[data-v-eda4004e]:hover::before {
+    left: 100%;
+}
+.therapist-sign-btn[data-v-eda4004e]:active {
+    background: linear-gradient(135deg, #5a32a3 0%, #4a2a8a 100%);
+    transform: translateY(0.0625rem) scale(0.98);
+    box-shadow: 0 0.03125rem 0.125rem rgba(111, 66, 193, 0.4);
+}

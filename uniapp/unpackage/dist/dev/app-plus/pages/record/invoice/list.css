@@ -1,0 +1,235 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.invoice-list-container[data-v-ddd6b283] {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding-bottom: 1.25rem;
+}
+.search-section[data-v-ddd6b283] {
+  background: #fff;
+  padding: 0.625rem;
+  margin-bottom: 0.625rem;
+}
+.search-section .search-form .form-item[data-v-ddd6b283] {
+  margin-bottom: 0.625rem;
+}
+.search-section .search-form .form-item .date-range[data-v-ddd6b283] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search-section .search-form .form-item .date-range .date-picker[data-v-ddd6b283] {
+  flex: 1;
+  padding: 0.625rem;
+  background: #f8f8f8;
+  border-radius: 0.25rem;
+  text-align: center;
+}
+.search-section .search-form .form-item .date-range .date-picker uni-text[data-v-ddd6b283] {
+  font-size: 0.875rem;
+  color: #333;
+}
+.search-section .search-form .form-item .date-range .separator[data-v-ddd6b283] {
+  margin: 0 0.625rem;
+  font-size: 0.875rem;
+  color: #999;
+}
+.search-section .search-form .search-buttons[data-v-ddd6b283] {
+  display: flex;
+  gap: 0.625rem;
+}
+.search-section .search-form .search-buttons uni-button[data-v-ddd6b283] {
+  flex: 1;
+  height: 2.1875rem;
+  line-height: 2.1875rem;
+  font-size: 0.875rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+.search-section .search-form .search-buttons .search-btn[data-v-ddd6b283] {
+  background: #00adef;
+  color: #fff;
+}
+.search-section .search-form .search-buttons .reset-btn[data-v-ddd6b283] {
+  background: #f5f5f5;
+  color: #666;
+}
+.list-section[data-v-ddd6b283] {
+  padding: 0 0.625rem;
+}
+.list-section .invoice-list .invoice-item[data-v-ddd6b283] {
+  position: relative;
+  background: #fff;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  margin-bottom: 0.625rem;
+  box-shadow: 0 0.0625rem 0.375rem rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+.list-section .invoice-list .invoice-item .invoice-content[data-v-ddd6b283]:active {
+  opacity: 0.8;
+}
+.list-section .invoice-list .invoice-item .action-buttons[data-v-ddd6b283] {
+  margin-top: 0.625rem;
+  padding-top: 0.625rem;
+  border-top: 0.03125rem solid #f0f0f0;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row[data-v-ddd6b283] {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row .action-btn[data-v-ddd6b283] {
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+  border-radius: 0.25rem;
+  border: none;
+  transition: all 0.3s;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row .action-btn.approve-btn[data-v-ddd6b283] {
+  background: #4caf50;
+  color: #fff;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row .action-btn.approve-btn[data-v-ddd6b283]:active {
+  background: #45a049;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row .action-btn.reject-btn[data-v-ddd6b283] {
+  background: #f44336;
+  color: #fff;
+}
+.list-section .invoice-list .invoice-item .action-buttons .action-row .action-btn.reject-btn[data-v-ddd6b283]:active {
+  background: #da190b;
+}
+.list-section .invoice-list .invoice-item .download-btn-container[data-v-ddd6b283] {
+  position: absolute;
+  bottom: 0.625rem;
+  right: 0.625rem;
+  z-index: 10;
+}
+.list-section .invoice-list .invoice-item .download-btn-container .download-btn-small[data-v-ddd6b283] {
+  padding: 0.375rem 0.625rem;
+  font-size: 0.6875rem;
+  border-radius: 0.625rem;
+  border: none;
+  background: #00adef;
+  color: #fff;
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 173, 239, 0.3);
+  transition: all 0.3s;
+}
+.list-section .invoice-list .invoice-item .download-btn-container .download-btn-small[data-v-ddd6b283]:active {
+  background: #0099d9;
+  transform: scale(0.95);
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row[data-v-ddd6b283] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .invoice-number[data-v-ddd6b283] {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .status-badge[data-v-ddd6b283] {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.625rem;
+  font-size: 0.6875rem;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .status-badge.pending[data-v-ddd6b283] {
+  background: #fff3e0;
+  color: #ff9800;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .status-badge.processing[data-v-ddd6b283] {
+  background: #fff3e0;
+  color: #ff9800;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .status-badge.invoiced[data-v-ddd6b283] {
+  background: #e8f5e9;
+  color: #4caf50;
+}
+.list-section .invoice-list .invoice-item .invoice-content .header-row .status-badge.failed[data-v-ddd6b283] {
+  background: #ffebee;
+  color: #f44336;
+}
+.list-section .invoice-list .invoice-item .invoice-content .info-row[data-v-ddd6b283] {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.375rem;
+  font-size: 0.8125rem;
+}
+.list-section .invoice-list .invoice-item .invoice-content .info-row[data-v-ddd6b283]:last-child {
+  margin-bottom: 0;
+}
+.list-section .invoice-list .invoice-item .invoice-content .info-row .label[data-v-ddd6b283] {
+  color: #999;
+}
+.list-section .invoice-list .invoice-item .invoice-content .info-row .value[data-v-ddd6b283] {
+  color: #333;
+}
+.list-section .invoice-list .invoice-item .invoice-content .info-row .value.amount[data-v-ddd6b283] {
+  color: #ff6b35;
+  font-weight: bold;
+}
+.list-section .empty-state[data-v-ddd6b283] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.125rem 0;
+}
+.list-section .empty-state .empty-text[data-v-ddd6b283] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.list-section .loading-state[data-v-ddd6b283] {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 0;
+}
+.list-section .loading-state .loading-text[data-v-ddd6b283] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.load-more-section[data-v-ddd6b283] {
+  padding: 0.625rem;
+  text-align: center;
+}
+.load-more-section .loading-more .tip-text[data-v-ddd6b283],
+.load-more-section .loading-more .loading-text[data-v-ddd6b283],
+.load-more-section .load-more-tip .tip-text[data-v-ddd6b283],
+.load-more-section .load-more-tip .loading-text[data-v-ddd6b283],
+.load-more-section .no-more-tip .tip-text[data-v-ddd6b283],
+.load-more-section .no-more-tip .loading-text[data-v-ddd6b283] {
+  font-size: 0.75rem;
+  color: #999;
+}
+.load-more-section .load-more-tip[data-v-ddd6b283] {
+  cursor: pointer;
+}
+.load-more-section .load-more-tip .tip-text[data-v-ddd6b283] {
+  color: #00adef;
+}

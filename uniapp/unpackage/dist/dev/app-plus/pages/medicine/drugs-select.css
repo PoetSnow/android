@@ -1,0 +1,360 @@
+
+.container[data-v-d1cd9679] {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+    padding-bottom: 3.75rem;
+}
+.navbar[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.625rem 0.9375rem;
+    background-color: #fff;
+    border-bottom: 0.03125rem solid #e9ecef;
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar-left[data-v-d1cd9679] {
+    width: 1.875rem;
+}
+.navbar-back[data-v-d1cd9679] {
+    font-size: 1.125rem;
+    color: #333;
+}
+.navbar-title[data-v-d1cd9679] {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+}
+.navbar-right[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+.navbar-dots[data-v-d1cd9679] {
+    font-size: 1rem;
+    color: #666;
+}
+.navbar-target[data-v-d1cd9679] {
+    font-size: 0.875rem;
+}
+.selection-summary-bar[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0.9375rem;
+    background-color: #fff;
+    border-bottom: 0.03125rem solid #e9ecef;
+    margin-bottom: 0.5rem;
+}
+.left-actions[data-v-d1cd9679] {
+    display: flex;
+    gap: 0.9375rem;
+    margin-right: 1.25rem;
+}
+.action-item[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    background-color: #f8f9fa;
+    border: 0.03125rem solid #e9ecef;
+    transition: all 0.2s;
+}
+.action-item[data-v-d1cd9679]:active {
+    background-color: #e9ecef;
+    transform: scale(0.98);
+}
+.action-icon[data-v-d1cd9679] {
+    font-size: 0.75rem;
+}
+.action-text[data-v-d1cd9679] {
+    font-size: 0.75rem;
+    color: #666;
+}
+.summary-info[data-v-d1cd9679] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #f8f9fa;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #e9ecef;
+    min-width: 3.125rem;
+}
+.selected-count[data-v-d1cd9679] {
+    font-size: 0.8125rem;
+    color: #333;
+    font-weight: 600;
+}
+.total-info[data-v-d1cd9679] {
+    font-size: 0.6875rem;
+    color: #666;
+}
+.add-complete-btn[data-v-d1cd9679] {
+    background-color: #007aff;
+    color: #fff;
+    border: none;
+    border-radius: 1.25rem;
+    padding: 0px 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-left: 1.25rem;
+    margin-right: 0;
+}
+.add-complete-btn[data-v-d1cd9679]:disabled {
+    background-color: #ccc;
+    color: #999;
+}
+.medicine-input-area[data-v-d1cd9679] {
+    background-color: #fff;
+    padding: 0.75rem 0.9375rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+    margin-top: 0.25rem;
+}
+.selected-medicines[data-v-d1cd9679] {
+    margin-bottom: 0.625rem;
+}
+.selected-medicines-header[data-v-d1cd9679] {
+    padding: 0.5rem 0;
+    border-bottom: 0.03125rem solid #e9ecef;
+    margin-bottom: 0.5rem;
+}
+.selected-medicines-title[data-v-d1cd9679] {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #333;
+    display: block;
+}
+.medicine-row[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.75rem 0;
+    border-bottom: 0.03125rem solid #f0f0f0;
+    margin-bottom: 0.25rem;
+}
+.medicine-row[data-v-d1cd9679]:last-child {
+    border-bottom: none;
+}
+.medicine-remove[data-v-d1cd9679] {
+    width: 1.25rem;
+    height: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.remove-icon[data-v-d1cd9679] {
+    font-size: 0.75rem;
+    color: #ff4d4f;
+}
+.medicine-name[data-v-d1cd9679] {
+    flex: 1;
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 500;
+}
+.medicine-quantity[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.quantity-input[data-v-d1cd9679] {
+    width: 2.5rem;
+    height: 1.875rem;
+    border: 0.03125rem solid #ddd;
+    border-radius: 0.25rem;
+    text-align: center;
+    font-size: 0.8125rem;
+    padding: 0 0.25rem;
+}
+.quantity-input[data-v-d1cd9679]:focus {
+    border-color: #007aff;
+    outline: none;
+}
+.quantity-input.error[data-v-d1cd9679] {
+    border-color: #ff4d4f;
+}
+.quantity-unit[data-v-d1cd9679] {
+    font-size: 0.75rem;
+    color: #666;
+}
+.quantity-error[data-v-d1cd9679] {
+    font-size: 0.625rem;
+    color: #ff4d4f;
+    margin-top: 0.125rem;
+    display: block;
+    white-space: nowrap;
+}
+.medicine-decoction[data-v-d1cd9679] {
+    min-width: 3.75rem;
+}
+.decoction-picker[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.375rem 0.5rem;
+    border: 0.03125rem solid #ddd;
+    border-radius: 0.25rem;
+    background-color: #f8f9fa;
+    font-size: 0.75rem;
+    color: #333;
+}
+.picker-arrow[data-v-d1cd9679] {
+    font-size: 0.625rem;
+    color: #999;
+}
+.search-input-container[data-v-d1cd9679] {
+    margin-top: 0.75rem;
+    padding-top: 0.5rem;
+    border-top: 0.03125rem solid #f0f0f0;
+}
+.search-input[data-v-d1cd9679] {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 0.625rem;
+    border: 0.03125rem solid #ddd;
+    border-radius: 1.25rem;
+    font-size: 0.875rem;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+}
+.medicine-list[data-v-d1cd9679] {
+    background-color: #fff;
+    margin-top: 0.625rem;
+}
+.loading[data-v-d1cd9679],
+  .empty-state[data-v-d1cd9679] {
+    text-align: center;
+    padding: 1.875rem 0;
+    color: #666;
+    font-size: 0.875rem;
+}
+.medicine-item[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9375rem;
+    margin-bottom: 0.625rem;
+    background-color: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+.medicine-info[data-v-d1cd9679] {
+    flex: 1;
+}
+.medicine-name[data-v-d1cd9679] {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+.medicine-details[data-v-d1cd9679] {
+    display: flex;
+    gap: 0.625rem;
+    margin-bottom: 0.375rem;
+}
+.medicine-form[data-v-d1cd9679],
+  .medicine-unit[data-v-d1cd9679] {
+    font-size: 0.75rem;
+    color: #666;
+    background-color: #f0f0f0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+}
+.medicine-meta[data-v-d1cd9679] {
+    display: flex;
+    gap: 0.5rem;
+}
+.medicine-alias[data-v-d1cd9679],
+  .medicine-pinyin[data-v-d1cd9679] {
+    font-size: 0.6875rem;
+    color: #999;
+}
+.medicine-arrow[data-v-d1cd9679] {
+    font-size: 1rem;
+    color: #ccc;
+    margin-left: 0.625rem;
+}
+.load-more[data-v-d1cd9679] {
+    text-align: center;
+    padding: 1.25rem 0;
+}
+.load-more-btn[data-v-d1cd9679] {
+    background-color: #f8f9fa;
+    color: #666;
+    border: 0.03125rem solid #ddd;
+    border-radius: 1.25rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+}
+.bottom-action-bar[data-v-d1cd9679] {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    border-top: 0.03125rem solid #e9ecef;
+    padding: 0.625rem 0.9375rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.left-section[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+.historical-text[data-v-d1cd9679] {
+    font-size: 0.75rem;
+    color: #666;
+    white-space: nowrap;
+}
+.historical-pills[data-v-d1cd9679] {
+    display: flex;
+    gap: 0.5rem;
+}
+.historical-pill[data-v-d1cd9679] {
+    background-color: #f0f0f0;
+    color: #333;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    font-size: 0.6875rem;
+    cursor: pointer;
+}
+.right-actions[data-v-d1cd9679] {
+    display: flex;
+    gap: 0.5rem;
+}
+.quick-action-btn[data-v-d1cd9679] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    background-color: #f8f9fa;
+    color: #666;
+    border: 0.03125rem solid #ddd;
+    border-radius: 0.625rem;
+    padding: 0.375rem 0.625rem;
+    font-size: 0.6875rem;
+}
+.action-icon[data-v-d1cd9679] {
+    font-size: 0.625rem;
+}
+.search-tip[data-v-d1cd9679] {
+    text-align: center;
+    padding: 1.25rem 0;
+    color: #999;
+    font-size: 0.875rem;
+}
+.tip-text[data-v-d1cd9679] {
+    display: inline-block;
+    padding: 0.3125rem 0.625rem;
+    background-color: #f0f0f0;
+    border-radius: 0.625rem;
+}

@@ -1,0 +1,248 @@
+{
+  "@platforms": [
+    "android",
+    "iPhone",
+    "iPad"
+  ],
+  "id": "__UNI__525C0AF",
+  "name": "NxunAi",
+  "version": {
+    "name": "1.0.41",
+    "code": 141
+  },
+  "description": "",
+  "developer": {
+    "name": "",
+    "email": "",
+    "url": ""
+  },
+  "permissions": {
+    "LivePusher": {},
+    "Bluetooth": {},
+    "Camera": {},
+    "UniNView": {
+      "description": "UniNView原生渲染"
+    }
+  },
+  "plus": {
+    "useragent": {
+      "value": "uni-app",
+      "concatenate": true
+    },
+    "splashscreen": {
+      "target": "id:1",
+      "autoclose": true,
+      "waiting": true,
+      "delay": 0
+    },
+    "popGesture": "close",
+    "launchwebview": {
+      "id": "1",
+      "kernel": "WKWebview"
+    },
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3,
+    "compatible": {
+      "ignoreVersion": true
+    },
+    "distribute": {
+      "splashscreen": {
+        "androidStyle": "common"
+      },
+      "icons": {
+        "android": {
+          "hdpi": "unpackage/res/icons/72x72.png",
+          "xhdpi": "unpackage/res/icons/96x96.png",
+          "xxhdpi": "unpackage/res/icons/144x144.png",
+          "xxxhdpi": "unpackage/res/icons/192x192.png"
+        },
+        "ios": {
+          "appstore": "unpackage/res/icons/1024x1024.png",
+          "ipad": {
+            "app": "unpackage/res/icons/76x76.png",
+            "app@2x": "unpackage/res/icons/152x152.png",
+            "notification": "unpackage/res/icons/20x20.png",
+            "notification@2x": "unpackage/res/icons/40x40.png",
+            "proapp@2x": "unpackage/res/icons/167x167.png",
+            "settings": "unpackage/res/icons/29x29.png",
+            "settings@2x": "unpackage/res/icons/58x58.png",
+            "spotlight": "unpackage/res/icons/40x40.png",
+            "spotlight@2x": "unpackage/res/icons/80x80.png"
+          },
+          "iphone": {
+            "app@2x": "unpackage/res/icons/120x120.png",
+            "app@3x": "unpackage/res/icons/180x180.png",
+            "notification@2x": "unpackage/res/icons/40x40.png",
+            "notification@3x": "unpackage/res/icons/60x60.png",
+            "settings@2x": "unpackage/res/icons/58x58.png",
+            "settings@3x": "unpackage/res/icons/87x87.png",
+            "spotlight@2x": "unpackage/res/icons/80x80.png",
+            "spotlight@3x": "unpackage/res/icons/120x120.png"
+          }
+        }
+      },
+      "google": {
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+          "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+          "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+          "<uses-feature android:name=\"android.hardware.camera\"/>"
+        ],
+        "minSdkVersion": 21,
+        "targetSdkVersion": 35
+      },
+      "apple": {
+        "dSYMs": false,
+        "privacyDescription": {
+          "NSPhotoLibraryUsageDescription": "应用需要使用相册，用于选择图片上传",
+          "NSCameraUsageDescription": "应用需要使用摄像头，用于拍照上传",
+          "NSMicrophoneUsageDescription": "应用需要使用麦克风，用于直播推流 拍照",
+          "NSLocationAlwaysUsageDescription": "应用需要使用蓝牙搜索并连接设备，iOS 系统要求同时申请定位权限，否则无法使用蓝牙功能。",
+          "NSBluetoothPeripheralUsageDescription": "应用需要使用蓝牙来连接和管理外部设备，读取数据",
+          "NSBluetoothAlwaysUsageDescription": "应用需要使用蓝牙来连接和管理外部设备，读取数据",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "应用需要在后台使用蓝牙连接设备，iOS 要求同时申请位置信息权限。",
+          "NSLocationWhenInUseUsageDescription": "应用需要使用蓝牙搜索并连接设备，iOS 系统要求同时申请定位权限，否则无法使用蓝牙功能。"
+        },
+        "idfa": false
+      },
+      "plugins": {
+        "audio": {
+          "mp3": {
+            "description": "Android平台录音支持MP3格式文件"
+          }
+        }
+      }
+    },
+    "locales": {
+      "en": {
+        "ios": {
+          "privacyDescription": {
+            "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to select and upload images.",
+            "NSCameraUsageDescription": "The app requires access to the camera to take photos for health analysis reports. Photos are used solely for analysis and are not uploaded or shared publicly.",
+            "NSMicrophoneUsageDescription": "This app requires access to your microphone for live streaming and photo capture.",
+            "NSLocationAlwaysUsageDescription": "This app needs location access to search for and connect to Bluetooth devices. iOS requires location permission for Bluetooth functionality.",
+            "NSLocationWhenInUseUsageDescription": "This app needs location access to search for and connect to Bluetooth devices. iOS requires location permission for Bluetooth functionality.",
+            "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs background location access to maintain Bluetooth connections. iOS requires location permission for Bluetooth functionality.",
+            "NSBluetoothPeripheralUsageDescription": "This app uses Bluetooth to connect to and manage external devices, and to read data from them.",
+            "NSBluetoothAlwaysUsageDescription": "This app uses Bluetooth to connect to and manage external devices, and to read data from them."
+          }
+        }
+      },
+      "zh": {
+        "ios": {
+          "privacyDescription": {
+            "NSPhotoLibraryUsageDescription": "应用需要使用相册，用于选择图片上传。",
+            "NSCameraUsageDescription": "本应用需要使用摄像头进行拍照，以便生成健康分析。拍摄的照片仅用于分析，不会上传或公开。",
+            "NSMicrophoneUsageDescription": "应用需要使用麦克风，用于直播推流和拍照。",
+            "NSLocationAlwaysUsageDescription": "应用需要使用蓝牙搜索并连接设备，iOS 系统要求同时申请定位权限，否则无法使用蓝牙功能。",
+            "NSLocationWhenInUseUsageDescription": "应用需要使用蓝牙搜索并连接设备，iOS 系统要求同时申请定位权限，否则无法使用蓝牙功能。",
+            "NSLocationAlwaysAndWhenInUseUsageDescription": "应用需要在后台使用蓝牙连接设备，iOS 要求同时申请位置信息权限。",
+            "NSBluetoothPeripheralUsageDescription": "应用需要使用蓝牙来连接和管理外部设备，读取数据。",
+            "NSBluetoothAlwaysUsageDescription": "应用需要使用蓝牙来连接和管理外部设备，读取数据。"
+          }
+        }
+      }
+    },
+    "nativePlugins": {
+      "YangChuan-YCiOSFileSelect": {
+        "__plugin_info__": {
+          "name": "ios-uniapp 文件选取word,pdf,xls等文件",
+          "description": "uniapp iOS文件选取 iOS选取text,pdf,word,doc,xls,ppt",
+          "platforms": "iOS",
+          "url": "https://ext.dcloud.net.cn/plugin?id=1311",
+          "android_package_name": "one.tcmai.app",
+          "ios_bundle_id": "one.tcmai.app",
+          "isCloud": true,
+          "bought": 1,
+          "pid": "1311",
+          "parameters": {}
+        }
+      }
+    },
+    "statusbar": {
+      "immersed": "supportedDevice",
+      "style": "dark",
+      "background": "#F8F8F8"
+    },
+    "uniStatistics": {
+      "enable": false
+    },
+    "allowsInlineMediaPlayback": true,
+    "safearea": {
+      "background": "#ffffff",
+      "bottom": {
+        "offset": "auto"
+      }
+    },
+    "uni-app": {
+      "control": "uni-v3",
+      "vueVersion": "3",
+      "compilerVersion": "4.76",
+      "nvueCompiler": "uni-app",
+      "renderer": "auto",
+      "nvue": {
+        "flex-direction": "column"
+      },
+      "nvueLaunchMode": "normal",
+      "webView": {
+        "minUserAgentVersion": "49.0"
+      }
+    },
+    "tabBar": {
+      "position": "bottom",
+      "color": "#999999",
+      "selectedColor": "#00ADEF",
+      "borderStyle": "rgba(255,255,255,0.4)",
+      "blurEffect": "none",
+      "fontSize": "10px",
+      "iconWidth": "24px",
+      "spacing": "3px",
+      "height": "50px",
+      "list": [
+        {
+          "pagePath": "pages/index/index",
+          "iconPath": "/static/home.png",
+          "selectedIconPath": "/static/home-active.png",
+          "text": "Home"
+        },
+        {
+          "pagePath": "pages/my/my",
+          "iconPath": "/static/medical.png",
+          "selectedIconPath": "/static/medical-active.png",
+          "text": "My"
+        }
+      ],
+      "backgroundColor": "#ffffff",
+      "selectedIndex": 0,
+      "shown": true,
+      "child": [
+        "lauchwebview"
+      ],
+      "selected": 0
+    }
+  },
+  "app-harmony": {
+    "useragent": {
+      "value": "uni-app",
+      "concatenate": true
+    },
+    "uniStatistics": {
+      "enable": false
+    },
+    "safearea": {
+      "background": "#ffffff",
+      "bottom": {
+        "offset": "auto"
+      }
+    }
+  },
+  "launch_path": "__uniappview.html",
+  "fallbackLocale": "en"
+}

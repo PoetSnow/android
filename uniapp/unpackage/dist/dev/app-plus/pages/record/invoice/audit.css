@@ -1,0 +1,271 @@
+
+.audit-container[data-v-bdd81b70] {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+  /* Tab切换样式 */
+.tab-section[data-v-bdd81b70] {
+    background-color: #fff;
+    padding: 0 0.625rem;
+    margin: 0.625rem 0.625rem 0 0.625rem;
+    border-radius: 0.375rem 0.375rem 0 0;
+}
+.tab-container[data-v-bdd81b70] {
+    display: flex;
+    border-bottom: 0.03125rem solid #eee;
+}
+.tab-item[data-v-bdd81b70] {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9375rem 0.625rem;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.tab-item.active[data-v-bdd81b70] {
+    color: #007aff;
+}
+.tab-item.active[data-v-bdd81b70]::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1.875rem;
+    height: 0.125rem;
+    background-color: #007aff;
+    border-radius: 0.0625rem;
+}
+.tab-text[data-v-bdd81b70] {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: inherit;
+}
+
+  /* 搜索区域样式 */
+.search-section[data-v-bdd81b70] {
+    background-color: #fff;
+    padding: 0.9375rem 0.625rem;
+    margin: 0 0.625rem 0.625rem 0.625rem;
+    border-radius: 0 0 0.375rem 0.375rem;
+}
+.search-form[data-v-bdd81b70] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.78125rem;
+}
+.form-item[data-v-bdd81b70] {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.date-range[data-v-bdd81b70] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+.date-range uni-picker[data-v-bdd81b70] {
+    flex: 1;
+    width: 100%;
+}
+.date-picker[data-v-bdd81b70] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5625rem 0.46875rem;
+    background-color: #f8f8f8;
+    border-radius: 0.25rem;
+    flex: 1;
+    font-size: 0.875rem;
+    color: #666;
+    text-align: center;
+    min-height: 1.875rem;
+    box-sizing: border-box;
+}
+.separator[data-v-bdd81b70] {
+    font-size: 0.875rem;
+    color: #999;
+    padding: 0 0.3125rem;
+    flex-shrink: 0;
+}
+.search-buttons[data-v-bdd81b70] {
+    display: flex;
+    gap: 0.625rem;
+    margin-top: 0.46875rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+.search-btn[data-v-bdd81b70],
+  .reset-btn[data-v-bdd81b70] {
+    flex: 1;
+    padding: 0.375rem;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    border: none;
+    height: 1.875rem;
+    line-height: 1.125rem;
+}
+.search-btn[data-v-bdd81b70] {
+    background-color: #007aff;
+    color: #fff;
+}
+.reset-btn[data-v-bdd81b70] {
+    background-color: #f0f0f0;
+    color: #666;
+}
+
+  /* 列表区域样式 */
+.list-section[data-v-bdd81b70] {
+    margin: 0.625rem;
+}
+.invoice-list[data-v-bdd81b70] {
+    background-color: #fff;
+    border-radius: 0.375rem;
+}
+.invoice-item[data-v-bdd81b70] {
+    padding: 0.9375rem;
+    border-bottom: 0.03125rem solid #eee;
+    cursor: pointer;
+}
+.invoice-item[data-v-bdd81b70]:last-child {
+    border-bottom: none;
+}
+.invoice-item[data-v-bdd81b70]:active {
+    background-color: #f8f8f8;
+}
+.invoice-content[data-v-bdd81b70] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.46875rem;
+}
+.invoice-header[data-v-bdd81b70] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.invoice-info[data-v-bdd81b70] {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+.invoice-number[data-v-bdd81b70] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: bold;
+}
+.status-badge[data-v-bdd81b70] {
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    font-size: 0.6875rem;
+}
+.status-badge.pending[data-v-bdd81b70] {
+    background: #fff3e0;
+    color: #ff9800;
+}
+.status-badge.approved[data-v-bdd81b70] {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+.status-badge.invoiced[data-v-bdd81b70] {
+    background: #e8f5e9;
+    color: #4caf50;
+}
+.status-badge.rejected[data-v-bdd81b70] {
+    background: #ffebee;
+    color: #f44336;
+}
+.invoice-amount[data-v-bdd81b70] {
+    font-size: 1rem;
+    color: #ff6b35;
+    font-weight: bold;
+}
+.patient-info[data-v-bdd81b70],
+  .doctor-info[data-v-bdd81b70] {
+    display: flex;
+    align-items: center;
+}
+.patient-name[data-v-bdd81b70],
+  .doctor-name[data-v-bdd81b70] {
+    font-size: 0.8125rem;
+    color: #666;
+}
+.invoice-details[data-v-bdd81b70] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+.create-time[data-v-bdd81b70],
+  .diagnosis-count[data-v-bdd81b70] {
+    font-size: 0.75rem;
+    color: #999;
+}
+.action-buttons[data-v-bdd81b70] {
+    display: flex;
+    gap: 0.625rem;
+    margin-top: 0.3125rem;
+}
+.approve-btn[data-v-bdd81b70],
+  .reject-btn[data-v-bdd81b70] {
+    flex: 1;
+    padding: 0.375rem 0.625rem;
+    border-radius: 0.25rem;
+    font-size: 0.8125rem;
+    border: none;
+    height: 1.875rem;
+    line-height: 1.125rem;
+}
+.approve-btn[data-v-bdd81b70] {
+    background-color: #4caf50;
+    color: #fff;
+}
+.reject-btn[data-v-bdd81b70] {
+    background-color: #f44336;
+    color: #fff;
+}
+
+  /* 空状态和加载状态 */
+.empty-state[data-v-bdd81b70],
+  .loading-state[data-v-bdd81b70] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3.125rem 0.625rem;
+    background-color: #fff;
+    border-radius: 0.375rem;
+}
+.empty-text[data-v-bdd81b70],
+  .loading-text[data-v-bdd81b70] {
+    font-size: 0.875rem;
+    color: #999;
+}
+
+  /* 加载更多样式 */
+.load-more-section[data-v-bdd81b70] {
+    padding: 0.9375rem 0.625rem;
+    text-align: center;
+}
+.loading-more[data-v-bdd81b70],
+  .load-more-tip[data-v-bdd81b70],
+  .no-more[data-v-bdd81b70] {
+    padding: 0.625rem;
+    background-color: #fff;
+    border-radius: 0.375rem;
+    margin: 0 0.625rem;
+}
+.loading-text[data-v-bdd81b70],
+  .tip-text[data-v-bdd81b70],
+  .no-more-text[data-v-bdd81b70] {
+    font-size: 0.875rem;
+    color: #999;
+}
+.loading-text[data-v-bdd81b70] {
+    color: #007aff;
+}
+.no-more-text[data-v-bdd81b70] {
+    color: #ccc;
+}

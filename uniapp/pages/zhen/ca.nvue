@@ -1,0 +1,291 @@
+<template>
+  <view class="container">
+    <!-- Camera Feed (live-pusher) -->
+    <live-pusher
+      v-if="livePusherLayout.width && livePusherLayout.height"
+      id="livePusher"
+      class="live-pusher"
+      :style="{ width: livePusherLayout.width + 'px', height: livePusherLayout.height + 'px' }"
+      url="rtmp://dummy.url.com/live/stream"
+      mode="RTC"
+      :autopush="false"
+      :device-position="devicePosition"
+      @statechange="onStateChange"
+      @error="onLiveError"></live-pusher>
+
+    <!-- UI Overlay Layer -->
+    <view class="ui-overlay">
+      <!-- Top Instruction Text -->
+      <view class="top-instructions">
+        <text class="instructions-small"> {{ currentTextTips }}</text>
+      </view>
+
+      <!-- Face Shape Mask -->
+      <image
+        class="face-mask"
+        :src="currentMaskImg"
+        :style="{ width: livePusherLayout.width + 'px' }"
+        mode="widthFix"></image>
+      <!-- Bottom Controls -->
+      <!-- Bottom Controls -->
+      <view class="controls">
+        <!-- 横向切换栏 -->
+        <scroller class="switch-bar" scroll-direction="horizontal" show-scrollbar="false">
+          <view
+            v-for="(item, index) in switchItems"
+            :key="index"
+            class="switch-item"
+            :class="{ active: selectedIndex === index }"
+            @click="selectItem(index)">
+            <text class="switch-text" :class="{ active: selectedIndex === index }">{{ item.body_name }}</text>
+          </view>
+        </scroller>
+
+        <!-- 拍照与切换摄像头 -->
+        <view class="control-buttons-row">
+          <view class="control-button">
+            <image class="control-icon" src="/static/icons/posture.png"></image>
+            <text class="control-text">正确姿势</text>
+          </view>
+
+          <view class="shutter-button-wrapper" @click="takePhoto">
+            <view class="shutter-button-inner"></view>
+          </view>
+
+          <view class="control-button" @click="switchCamera">
+            <image class="control-icon" src="/static/icons/phone.png"></image>
+            <text class="control-text">切换</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script setup>
+  import { ref, reactive, computed, getCurrentInstance, nextTick } from 'vue'
+
+  import { onReady } from '@dcloudio/uni-app'
+  import {
+    getpartlist,
+    createAcupoint,
+    checkStatus,
+    getResult,
+    createTonguet,
+    checkTongueStatus,
+    getTongueResult,
+    createFaceDiagnosis,
+    answerQuestion,
+    getFinalFaceResult
+  } from '@/api/acupoint.js'
+
+  const instance = getCurrentInstance()?.proxy
+  let livePusherContext = null
+
+  const devicePosition = ref('back')
+  const livePusherLayout = reactive({ width: 0, height: 0 })
+  // --- 遮罩切换配置 ---
+  var switchItems = ref([])
+  const selectedIndex = ref(0)
+  const currentMaskImg = computed(() => {
+    return switchItems.value.length > 0 ? switchItems.value[selectedIndex.value].img_url : ''
+  })
+  const currentTextTips = computed(() => {
+    return switchItems.value.length > 0
+      ? switchItems.value[selectedIndex.value].remark || uni.$t('zhen.acupoint_photo_tip')
+      : uni.$t('zhen.acupoint_photo_tip')
+  })
+
+  onReady(() => {
+    uni.getSystemInfo({
+      success: async res => {
+        const ress = await getpartlist()
+        switchItems.value = ress.result
+        livePusherLayout.width = res.windowWidth
+        // 这里减去底部按钮区域高度 150px
+        livePusherLayout.height = res.windowHeight - 150
+
+        nextTick(() => {
+          livePusherContext = uni.createLivePusherContext('livePusher', instance)
+          livePusherContext?.startPreview({
+            success: () => console.log('摄像头预览已开启'),
+            fail: err => console.error('摄像头预览开启失败', err)
+          })
+        })
+      }
+    })
+  })
+  function selectItem(index) {
+    selectedIndex.value = index
+    console.log('index', currentTextTips.value)
+  }
+  function switchCamera() {
+    if (!livePusherContext) return
+    livePusherContext.switchCamera({
+      success: () => {
+        devicePosition.value = devicePosition.value === 'back' ? 'front' : 'back'
+        console.log('摄像头已切换至:', devicePosition.value)
+      }
+    })
+  }
+
+  function takePhoto() {
+    if (!livePusherContext) return
+    uni.vibrateShort({})
+    livePusherContext.snapshot({
+      quality: 'high',
+      success: res => {
+        console.log('拍照成功，路径:', res)
+        uni.navigateTo({
+          url: `/pages/zhen/preview?path=${encodeURIComponent(res.message.tempImagePath)}`
+        })
+      },
+      fail: err => {
+        console.error('拍照失败:', err)
+        uni.showToast({ title: '拍照失败', icon: 'error' })
+      }
+    })
+  }
+
+  function onStateChange(e) {}
+  function onLiveError(e) {
+    console.error('LivePusher 错误:', e.detail)
+    uni.showModal({
+      title: '相机错误',
+      content: e.detail.errMsg || '未知错误，请重试',
+      showCancel: false
+    })
+  }
+</script>
+
+<style scoped>
+  .container {
+    flex: 1;
+    background-color: #000;
+  }
+
+  .live-pusher {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .face-mask {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 200px;
+    width: 100%;
+    height: calc(100% - 10px);
+    pointer-events: none;
+  }
+
+  .top-instructions {
+    margin-top: 40rpx;
+    align-items: center;
+  }
+
+  .instructions-small {
+    color: #fff;
+    font-size: 26rpx;
+    line-height: 40rpx;
+  }
+
+  .instructions-large {
+    color: #fff;
+    font-size: 36rpx;
+    font-weight: bold;
+    margin-top: 20rpx;
+  }
+
+  /* 底部控制区域 */
+  .controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 150px;
+    justify-content: flex-start;
+  }
+
+  /* 横向切换栏 */
+  .switch-bar {
+    width: 750rpx;
+    height: 80rpx;
+    background-color: #000;
+    flex-direction: row; /* 横向排列 */
+  }
+
+  .switch-item {
+    flex-shrink: 0; /* 防止被压缩 */
+    padding: 10rpx 5rpx;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .switch-text {
+    font-size: 26rpx;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 30rpx;
+    padding: 6rpx 16rpx;
+  }
+
+  /* 高亮时直接给 text 改样式，优先级高 */
+  .switch-text.active {
+    background-color: #0d6eff;
+    color: #fff;
+  }
+
+  /* 拍照和摄像头切换按钮行 */
+  .control-buttons-row {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10rpx;
+    flex: 1;
+  }
+
+  .control-button {
+    width: 150rpx;
+    align-items: center;
+  }
+
+  .control-icon {
+    width: 60rpx;
+    height: 60rpx;
+    margin-bottom: 12rpx;
+  }
+
+  .control-text {
+    color: #fff;
+    font-size: 24rpx;
+  }
+
+  .shutter-button-wrapper {
+    width: 150rpx;
+    height: 150rpx;
+    background-color: #fff;
+    border-radius: 75rpx;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .shutter-button-inner {
+    width: 130rpx;
+    height: 130rpx;
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 65rpx;
+  }
+</style>

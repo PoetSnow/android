@@ -1,0 +1,272 @@
+
+.detail-container[data-v-87b2e844] {
+    min-height: 100vh;
+    background: #f5f5f5;
+    padding-bottom: 0.625rem;
+}
+.header[data-v-87b2e844] {
+    padding: 0.75rem 0.625rem 0 0.625rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.title[data-v-87b2e844] {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+}
+.loading-state[data-v-87b2e844],
+  .empty-state[data-v-87b2e844] {
+    margin: 0.625rem;
+    padding: 3.125rem 0.625rem;
+    background: #fff;
+    border-radius: 0.375rem;
+    text-align: center;
+}
+.empty-state.small[data-v-87b2e844] {
+    padding: 1.25rem 0.625rem;
+}
+.loading-text[data-v-87b2e844],
+  .empty-text[data-v-87b2e844] {
+    font-size: 0.875rem;
+    color: #999;
+}
+.content[data-v-87b2e844] {
+    padding: 0 0.625rem 0.625rem 0.625rem;
+}
+.card[data-v-87b2e844] {
+    background: #fff;
+    border-radius: 0.375rem;
+    padding: 0.625rem;
+    margin-bottom: 0.5rem;
+}
+.card-actions[data-v-87b2e844] {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.375rem;
+}
+.consent-btn[data-v-87b2e844] {
+    background: #007aff;
+    color: #fff;
+    border: none;
+    border-radius: 0.25rem;
+    height: 2rem;
+    line-height: 2rem;
+    padding: 0 0.75rem;
+    font-size: 0.8125rem;
+}
+.section-title[data-v-87b2e844] {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+.row[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.4375rem 0;
+    border-bottom: 0.03125rem solid #f0f0f0;
+}
+.row[data-v-87b2e844]:last-child {
+    border-bottom: none;
+}
+.label[data-v-87b2e844] {
+    font-size: 0.8125rem;
+    color: #666;
+    margin-right: 0.5rem;
+}
+.value[data-v-87b2e844] {
+    font-size: 0.875rem;
+    color: #333;
+    text-align: right;
+    flex: 1;
+}
+.grid[data-v-87b2e844] {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.375rem;
+    margin-bottom: 0.25rem;
+}
+.grid-item[data-v-87b2e844] {
+    background: #f9fafb;
+    border: 0.03125rem solid #eee;
+    border-radius: 0.25rem;
+    padding: 0.5rem;
+}
+.grid-label[data-v-87b2e844] {
+    display: block;
+    font-size: 0.75rem;
+    color: #999;
+    margin-bottom: 0.25rem;
+}
+.grid-value[data-v-87b2e844] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 600;
+}
+.medicine-list[data-v-87b2e844] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+.medicine-item[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem;
+    background: #f9fafb;
+    border: 0.03125rem solid #eee;
+    border-radius: 0.25rem;
+}
+.medicine-name[data-v-87b2e844] {
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 600;
+}
+.medicine-meta[data-v-87b2e844] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1875rem;
+    text-align: right;
+    color: #666;
+    font-size: 0.75rem;
+}
+.medicine-meta .method[data-v-87b2e844] {
+    color: #007aff;
+}
+
+  /* 对齐开方页的用法用量视觉，仅做只读展示 */
+.usage-dosage-section .section-header[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    padding-bottom: 0.375rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+}
+.usage-dosage-section .section-icon[data-v-87b2e844] {
+    font-size: 0.75rem;
+    margin-right: 0.25rem;
+}
+.usage-dosage-section .calculator-title[data-v-87b2e844] {
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: #333;
+}
+.usage-content[data-v-87b2e844] {
+    margin-top: 0.5rem;
+}
+.usage-row[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    gap: 0.1875rem;
+    flex-wrap: wrap;
+}
+.required-mark[data-v-87b2e844] {
+    color: #e74c3c;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.usage-unit[data-v-87b2e844] {
+    font-size: 0.75rem;
+    color: #333;
+    font-weight: 500;
+}
+.usage-text[data-v-87b2e844] {
+    font-size: 0.75rem;
+    color: #666;
+}
+.value-chip[data-v-87b2e844] {
+    padding: 0.1875rem 0.5rem;
+    background: #f5f5f5;
+    color: #333;
+    border: 0.03125rem solid #e9ecef;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    min-width: 1.875rem;
+    text-align: center;
+}
+.dose-row[data-v-87b2e844] {
+    margin-top: 0.375rem;
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+}
+.dose-label[data-v-87b2e844] {
+    font-size: 0.75rem;
+    color: #666;
+}
+.dose-value[data-v-87b2e844] {
+    font-size: 0.8125rem;
+    color: #333;
+    background: #fff;
+    padding: 0.1875rem 0.375rem;
+    border: 0.03125rem solid #e9ecef;
+    border-radius: 0.375rem;
+}
+.remarks-content[data-v-87b2e844] {
+    margin-top: 0.75rem;
+    padding-top: 0.625rem;
+    border-top: 0.03125rem solid #d4edda;
+}
+.remarks-header[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+.remarks-icon[data-v-87b2e844] {
+    font-size: 0.75rem;
+}
+.remarks-title[data-v-87b2e844] {
+    font-size: 0.8125rem;
+    font-weight: bold;
+    color: #333;
+}
+.remarks-display.readonly[data-v-87b2e844] {
+    display: flex;
+    justify-content: center;
+}
+.remarks-text[data-v-87b2e844] {
+    font-size: 0.8125rem;
+    color: #333;
+    background: #f5f5f5;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #e9ecef;
+    max-width: 100%;
+    word-break: break-all;
+}
+
+  /* 药量计算样式（对齐整体灰系） */
+.dosage-calculator .section-header[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    padding-bottom: 0.375rem;
+    border-bottom: 0.03125rem solid #e9ecef;
+}
+.dosage-calculator .calculator-title[data-v-87b2e844] {
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: #333;
+}
+.calculator-content[data-v-87b2e844] {
+    display: flex;
+    justify-content: center;
+    padding-top: 0.5rem;
+}
+.dosage-info[data-v-87b2e844] {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.total-weight[data-v-87b2e844] {
+    font-size: 0.8125rem;
+    color: #333;
+    background: #fff;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.625rem;
+    border: 0.03125rem solid #e9ecef;
+}

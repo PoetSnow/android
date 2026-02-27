@@ -1,0 +1,15 @@
+{
+  "hash": "e820813b",
+  "configHash": "c36c3293",
+  "lockfileHash": "ee263c55",
+  "browserHash": "6ff71885",
+  "optimized": {
+    "pinia-plugin-persistedstate": {
+      "src": "../../../../../node_modules/pinia-plugin-persistedstate/dist/index.js",
+      "file": "pinia-plugin-persistedstate.js",
+      "fileHash": "3cd8ca4f",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

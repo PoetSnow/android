@@ -1,0 +1,47 @@
+
+.signature[data-v-9f7a0b85] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+}
+.signature[data-v-9f7a0b85],
+  .mycanvas[data-v-9f7a0b85] {
+    touch-action: none; /* 禁止手势触发页面滚动/缩放 */
+    -webkit-user-select: none; /* 禁止文字被选中 */
+    -webkit-touch-callout: none; /* 禁止长按菜单 */
+}
+  /* 签名区域占满除了按钮的空间 */
+.mycanvas[data-v-9f7a0b85] {
+    flex: 1;
+    width: 100%;
+    background-color: #ececec;
+}
+.footer[data-v-9f7a0b85] {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    border-top: 1px solid #ddd;
+}
+.left[data-v-9f7a0b85],
+  .right[data-v-9f7a0b85] {
+    line-height: 40px;
+    height: 40px;
+    width: 100px;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    background: #007aff;
+    border-radius: 8px;
+    opacity: 0.85;
+}

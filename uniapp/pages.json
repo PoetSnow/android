@@ -1,0 +1,399 @@
+{
+  "pages": [
+    // pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Home"
+      }
+    },
+    {
+      "path": "pages/my/my",
+      "style": {
+        "navigationBarTitleText": "My"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登陆"
+      }
+    },
+    {
+      "path": "pages/login/reset-password",
+      "style": {
+        "navigationBarTitleText": "重置密码"
+      }
+    },
+    {
+      "path": "pages/register/index",
+      "style": {
+        "navigationBarTitleText": "注册账号"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/record/tongue/index",
+      "style": {
+        "navigationBarTitleText": "舌诊记录",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50,
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/face/index",
+      "style": {
+        "navigationBarTitleText": "面诊记录",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50,
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/acupoint/index",
+      "style": {
+        "navigationBarTitleText": "穴位识别",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50,
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/pulse/index",
+      "style": {
+        "navigationBarTitleText": "脉冲记录",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50,
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/detail/index",
+      "style": {
+        "navigationBarTitleText": "辅诊详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/zhen/camera-tongue",
+      "style": {
+        "navigationBarTitleText": "舌诊"
+      }
+    },
+    {
+      "path": "pages/zhen/camera-face",
+      "style": {
+        "navigationBarTitleText": "面诊"
+      }
+    },
+    {
+      "path": "pages/zhen/camera-acupoint",
+      "style": {
+        "navigationBarTitleText": "穴位识别"
+      }
+    },
+    {
+      "path": "pages/record/report/index",
+      "style": {
+        "navigationBarTitleText": "检测报告",
+        "navigationBarBackgroundColor": "#ffffff",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50
+      }
+    },
+    {
+      "path": "pages/zhen/preview",
+      "style": {
+        "navigationBarTitleText": "照片预览"
+      }
+    },
+    {
+      "path": "pages/zhen/posture-guide",
+      "style": {
+        "navigationBarTitleText": "正确姿势",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/extra/privacy",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/extra/agreement",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/extra/data-source",
+      "style": {
+        "navigationBarTitleText": "数据来源说明",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/blue/device",
+      "style": {
+        "navigationBarTitleText": "设备列表"
+      }
+    },
+    {
+      "path": "pages/blue/index",
+      "style": {
+        "navigationBarTitleText": "脉像识别"
+      }
+    },
+    {
+      "path": "pages/order/index",
+      "style": {
+        "navigationBarTitleText": "添加诊疗"
+      }
+    },
+    {
+      "path": "pages/order/list",
+      "style": {
+        "navigationBarTitleText": "诊疗记录",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark"
+      }
+    },
+    {
+      "path": "pages/order/sign",
+      "style": {
+        "navigationBarTitleText": "签名",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/order/member-select",
+      "style": {
+        "navigationBarTitleText": "用户列表"
+      }
+    },
+    {
+      "path": "pages/order/product-select",
+      "style": {
+        "navigationBarTitleText": "产品列表"
+      }
+    },
+    {
+      "path": "pages/medicine/drugs-select",
+      "style": {
+        "navigationBarTitleText": "选择中药"
+      }
+    },
+    {
+      "path": "pages/medicine/index",
+      "style": {
+        "navigationBarTitleText": "患者信息"
+      }
+    },
+    {
+      "path": "pages/medicine/medical-history",
+      "style": {
+        "navigationBarTitleText": "病史记录"
+      }
+    },
+    {
+      "path": "pages/medicine/current-condition",
+      "style": {
+        "navigationBarTitleText": "当前病情"
+      }
+    },
+    {
+      "path": "pages/medicine/prescription",
+      "style": {
+        "navigationBarTitleText": "中药处方"
+      }
+    },
+    {
+      "path": "pages/medicine/detail",
+      "style": {
+        "navigationBarTitleText": "中药处方详情"
+      }
+    },
+    {
+      "path": "pages/medicine/consentForm",
+      "style": {
+        "navigationBarTitleText": "同意知情书"
+      }
+    },
+    {
+      "path": "pages/order/zhuShouHelper",
+      "style": {
+        "navigationBarTitleText": "填写助手"
+      }
+    },
+    {
+      "path": "pages/order/detail",
+      "style": {
+        "navigationBarTitleText": "订单详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/report/index",
+      "style": {
+        "navigationBarTitleText": "综合诊断报告",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/common/webview",
+      "style": {
+        "navigationBarTitleText": "webview"
+      }
+    },
+    {
+      "path": "pages/zhen/questionnaire",
+      "style": {
+        "navigationBarTitleText": "问卷调查",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/blue/PulseAnalysis",
+      "style": {
+        "navigationBarTitleText": "脉象分析"
+      }
+    },
+    {
+      "path": "pages/common/u-full-screen",
+      "style": {
+        "navigationStyle": "custom", // 取消本页面的导航栏
+        "app-plus": {
+          "animationType": "fade-in", // 设置fade-in淡入动画，为最合理的动画类型
+          "background": "transparent", // 背景透明
+          "backgroundColor": "rgba(0,0,0,0)", // 背景透明
+          "popGesture": "none" // 关闭IOS屏幕左边滑动关闭当前页面的功能
+        }
+      }
+    },
+    {
+      "path": "pages/doctor/list",
+      "style": {
+        "navigationBarTitleText": "全部医生",
+        "navigationBarBackgroundColor": "#ffffff",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50
+      }
+    },
+    {
+      "path": "pages/doctor/detail",
+      "style": {
+        "navigationBarTitleText": "医生详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/diagnosis/list",
+      "style": {
+        "navigationBarTitleText": "诊断记录",
+        "navigationBarBackgroundColor": "#ffffff",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50
+      }
+    },
+    {
+      "path": "pages/record/diagnosis/detail",
+      "style": {
+        "navigationBarTitleText": "诊断详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/invoice/list",
+      "style": {
+        "navigationBarTitleText": "开票记录",
+        "navigationBarBackgroundColor": "#ffffff",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 50
+      }
+    },
+    {
+      "path": "pages/record/invoice/detail",
+      "style": {
+        "navigationBarTitleText": "开票详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/record/invoice/audit",
+      "style": {
+        "navigationBarTitleText": "开票审核记录",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/advertisement/index",
+      "style": {
+        "navigationBarTitleText": "广告详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/settings/doctor_details",
+      "style": {
+        "navigationBarTitleText": "医生详情",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/settings/delete_account",
+      "style": {
+        "navigationBarTitleText": "注销账号",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/settings/deletion_request",
+      "style": {
+        "navigationBarTitleText": "账号删除申请",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    }
+  ],
+  "easycom": {
+    "autoscan": true, // 确保开启了自动扫描
+    "custom": {
+      // 这个规则匹配所有以 "qiun-" 开头的组件
+      // 例如 qiun-data-charts, qiun-error-tips 等
+      "^qiun-(.*)": "@/uni_modules/qiun-data-charts/components/qiun-$1/qiun-$1.vue"
+    }
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#00ADEF",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/home.png",
+        "selectedIconPath": "static/home-active.png",
+        "text": "Home"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "iconPath": "static/medical.png",
+        "selectedIconPath": "static/medical-active.png",
+        "text": "My"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.76"
+  },
+  "files": {
+    "utssdk/app-android/index.uts": {
+      "md5": "06651d68d4afc55077f9d4d250dd1102"
+    },
+    "utssdk/interface.uts": {
+      "md5": "3f70695a954c91d7500eaa520194daec"
+    },
+    "utssdk/unierror.uts": {
+      "md5": "d243f21074e7cd32e1502e7456fa1a9b"
+    },
+    "package.json": {
+      "md5": "00461527a54eb6b32da0edd251366130"
+    },
+    "utssdk/app-android/AndroidManifest.xml": {
+      "md5": "86ad9918c71599d210398625ec571532"
+    },
+    "utssdk/app-android/ChooseSystemImageActivity.kt": {
+      "md5": "d16ece807d7da5811f68f70b008a0efc"
+    },
+    "utssdk/app-android/config.json": {
+      "md5": "8fa3fa888c4fc18ea043670165756466"
+    },
+    "utssdk/app-android/FileUtils.kt": {
+      "md5": "f17b47b8c223dadc1f84ff01f5fda0d9"
+    },
+    "utssdk/app-android/Media.kt": {
+      "md5": "8aaf1e272e1ac57ca85e165427e76267"
+    }
+  }
+}

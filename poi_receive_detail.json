@@ -1,0 +1,30 @@
+{
+  "actOrderChargeByMt": [
+    {
+      "comment": "活动款",
+      "feeTypeDesc": "活动款",
+      "feeTypeId": 10019,
+      "moneyCent": 30
+    }
+  ],
+  "actOrderChargeByPoi": [
+    {
+      "comment": "购买感冒灵颗粒10g*9袋/盒原价20.0元现价14.2元",
+      "feeTypeDesc": "活动款",
+      "feeTypeId": 10019,
+      "moneyCent": 550
+    },
+    {
+      "comment": "减配送费5.0元",
+      "feeTypeDesc": "活动款",
+      "feeTypeId": 10019,
+      "moneyCent": 500
+    }
+  ],
+  "foodShareFeeChargeByPoi": 148,
+  "logisticsFee": 600,
+  "onlinePayment": 3570,
+  "productShareFeeChargeByPoi": 148,
+  "reconciliationExtras": "{\"performanceServiceFee\":3.5,\"platformChargeFee2\":0.0,\"chargeMode\":8}",
+  "wmPoiReceiveCent": 2452
+}

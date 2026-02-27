@@ -1,0 +1,229 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.diagnosis-list-container[data-v-2a586847] {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding-bottom: 3.75rem;
+}
+.search-section[data-v-2a586847] {
+  background: #fff;
+  padding: 0.625rem;
+  margin-bottom: 0.625rem;
+}
+.search-section .search-form .form-item[data-v-2a586847] {
+  margin-bottom: 0.625rem;
+}
+.search-section .search-form .form-item .date-range[data-v-2a586847] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search-section .search-form .form-item .date-range .date-picker[data-v-2a586847] {
+  flex: 1;
+  padding: 0.625rem;
+  background: #f8f8f8;
+  border-radius: 0.25rem;
+  text-align: center;
+}
+.search-section .search-form .form-item .date-range .date-picker uni-text[data-v-2a586847] {
+  font-size: 0.875rem;
+  color: #333;
+}
+.search-section .search-form .form-item .date-range .separator[data-v-2a586847] {
+  margin: 0 0.625rem;
+  font-size: 0.875rem;
+  color: #999;
+}
+.search-section .search-form .search-buttons[data-v-2a586847] {
+  display: flex;
+  gap: 0.625rem;
+}
+.search-section .search-form .search-buttons uni-button[data-v-2a586847] {
+  flex: 1;
+  height: 2.1875rem;
+  line-height: 2.1875rem;
+  font-size: 0.875rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+.search-section .search-form .search-buttons .search-btn[data-v-2a586847] {
+  background: #00adef;
+  color: #fff;
+}
+.search-section .search-form .search-buttons .reset-btn[data-v-2a586847] {
+  background: #f5f5f5;
+  color: #666;
+}
+.list-section[data-v-2a586847] {
+  padding: 0 0.625rem;
+}
+.list-section .diagnosis-list .diagnosis-item[data-v-2a586847] {
+  display: flex;
+  background: #fff;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  margin-bottom: 0.625rem;
+  box-shadow: 0 0.0625rem 0.375rem rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+.list-section .diagnosis-list .diagnosis-item.disabled[data-v-2a586847] {
+  opacity: 0.6;
+}
+.list-section .diagnosis-list .diagnosis-item[data-v-2a586847]:active {
+  transform: scale(0.98);
+}
+.list-section .diagnosis-list .diagnosis-item .checkbox-wrapper[data-v-2a586847] {
+  display: flex;
+  align-items: center;
+  margin-right: 0.625rem;
+}
+.list-section .diagnosis-list .diagnosis-item .checkbox-wrapper .checkbox[data-v-2a586847] {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 0.0625rem solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+.list-section .diagnosis-list .diagnosis-item .checkbox-wrapper .checkbox.checked[data-v-2a586847] {
+  background: #00adef;
+  border-color: #00adef;
+}
+.list-section .diagnosis-list .diagnosis-item .checkbox-wrapper .checkbox.checked .check-icon[data-v-2a586847] {
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content[data-v-2a586847] {
+  flex: 1;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .header-row[data-v-2a586847] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .header-row .patient-name[data-v-2a586847] {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .header-row .invoice-badge[data-v-2a586847] {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.625rem;
+  font-size: 0.6875rem;
+  background: #fff3e0;
+  color: #ff9800;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .header-row .invoice-badge.invoiced[data-v-2a586847] {
+  background: #e8f5e9;
+  color: #4caf50;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .info-row[data-v-2a586847] {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.375rem;
+  font-size: 0.8125rem;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .info-row .label[data-v-2a586847] {
+  color: #999;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .info-row .value[data-v-2a586847] {
+  color: #333;
+}
+.list-section .diagnosis-list .diagnosis-item .diagnosis-content .info-row .value.amount[data-v-2a586847] {
+  color: #ff6b35;
+  font-weight: bold;
+}
+.list-section .empty-state[data-v-2a586847] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.125rem 0;
+}
+.list-section .empty-state .empty-text[data-v-2a586847] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.list-section .loading-state[data-v-2a586847] {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem 0;
+}
+.list-section .loading-state .loading-text[data-v-2a586847] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.load-more-section[data-v-2a586847] {
+  padding: 0.625rem;
+  text-align: center;
+}
+.load-more-section .loading-more .tip-text[data-v-2a586847],
+.load-more-section .loading-more .loading-text[data-v-2a586847],
+.load-more-section .load-more-tip .tip-text[data-v-2a586847],
+.load-more-section .load-more-tip .loading-text[data-v-2a586847],
+.load-more-section .no-more-tip .tip-text[data-v-2a586847],
+.load-more-section .no-more-tip .loading-text[data-v-2a586847] {
+  font-size: 0.75rem;
+  color: #999;
+}
+.load-more-section .load-more-tip[data-v-2a586847] {
+  cursor: pointer;
+}
+.load-more-section .load-more-tip .tip-text[data-v-2a586847] {
+  color: #00adef;
+}
+.bottom-actions[data-v-2a586847] {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem;
+  background: #fff;
+  border-top: 0.03125rem solid #eee;
+  box-shadow: 0 -0.0625rem 0.375rem rgba(0, 0, 0, 0.08);
+}
+.bottom-actions .selected-count[data-v-2a586847] {
+  font-size: 0.875rem;
+  color: #333;
+}
+.bottom-actions .apply-btn[data-v-2a586847] {
+  padding: 0.625rem 1.25rem;
+  background: #00adef;
+  color: #fff;
+  font-size: 0.875rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+.bottom-actions .apply-btn[disabled][data-v-2a586847] {
+  opacity: 0.5;
+}

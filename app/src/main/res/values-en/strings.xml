@@ -1,0 +1,44 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">NXunAI</string>
+    
+    <!-- Common -->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="home_background">Home Background</string>
+    
+    <!-- Device not connected dialog -->
+    <string name="device_not_connected_message">Device is not connected. Please check the device connection and try again.</string>
+    <string name="camera_not_connected_message">Camera not connected, please reconnect the camera</string>
+    <string name="usb_camera_not_connected">USB camera not connected, please connect USB camera and try again.</string>
+    
+    <!-- Home screen dialog messages -->
+    <string name="system_error_message">System error, please contact device manufacturer</string>
+    <string name="system_error_contact_manufacturer">System error: Please contact device manufacturer</string>
+    <string name="device_not_activated_message">Device not activated, please go to settings page to activate device.</string>
+    <string name="config_fetch_failed_message">System error: Please contact device manufacturer</string>
+    <string name="network_not_connected_message">Device is not connected to network, please connect to network</string>
+    <string name="config_loading_message">Fetching device configuration, please try again later (cache will be automatically updated after network connection).</string>
+    <string name="api_error_message">System error: Please contact device manufacturer</string>
+    <string name="later">Later</string>
+    <string name="go_to_settings">Go to Settings</string>
+    <string name="force_update_dialog_background">Force Update Dialog Background</string>
+    
+    <!-- Reboot/Shutdown Dialog -->
+    <string name="confirm_reboot_message">Are you sure you want to reboot the device?</string>
+    
+    <!-- Network Settings -->
+    <string name="connect_failed">Connection failed</string>
+    
+    <!-- Device Activation -->
+    <string name="failed_to_get_device_config">Failed to get device configuration</string>
+    <string name="request_exception">Request exception</string>
+    
+    <!-- Version Info -->
+    <string name="download_url_empty">Download URL is empty</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_exception">Download exception</string>
+    <string name="downloading">Downloading</string>
+    <string name="update">Update</string>
+    <string name="latest_version_message">Already the latest version</string>
+    <string name="force_update_message">New version available, please update</string>
+</resources>
